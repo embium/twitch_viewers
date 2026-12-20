@@ -13,7 +13,7 @@ class TwitchViewBot:
     def play_twitch_stream(
         self,
         channel_name: str,
-        quality: str = "best",
+        quality: str = "worst",
         proxy: str | None = None,
         stop_event: threading.Event | None = None,
     ):
@@ -58,7 +58,7 @@ class TwitchViewBot:
         self,
         channel_name: str,
         quality: str = "best",
-        workers: int = 5,
+        workers: int = 1,
         proxy: str | None = None,
     ):
         """Keep multiple viewers connected to one Twitch channel."""

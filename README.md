@@ -59,8 +59,8 @@ python main.py CHANNEL [--quality QUALITY] [--workers WORKERS] [--proxy PROXY]
 ```
 
 - `CHANNEL` — Twitch channel name, without the `https://twitch.tv/` prefix.
-- `--quality` — Stream quality, such as `best` or `worst`. Defaults to `best`.
-- `--workers` — Number of concurrent workers. Defaults to `5`.
+- `--quality` — Stream quality, such as `best` or `worst`. Defaults to `worst`.
+- `--workers` — Number of concurrent workers. Defaults to `1`.
 - `--proxy` — Optional HTTP proxy URL.
 
 Example with options:
