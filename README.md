@@ -83,4 +83,6 @@ python -m py_compile main.py
 
 - Each worker connects to the same channel.
 - Workers reconnect after a stream ends, with a short delay between attempts.
+- Transient proxy and network failures, including HTTP 502/503/504 errors, are retried with exponential backoff up to 60 seconds.
 - If the requested quality is unavailable or the channel is offline, the script exits with an error.
+- A proxy must support the number of concurrent connections requested by `--workers`; a 504 from the proxy cannot be fixed by Streamlink.
