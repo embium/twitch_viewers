@@ -1,6 +1,5 @@
 import argparse
 import threading
-import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from streamlink.session.session import Streamlink
